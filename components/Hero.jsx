@@ -1,54 +1,37 @@
 "use client"
-
 import { motion } from "framer-motion"
-import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa"
 
 export default function Hero() {
   return (
-    <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-black via-purple-900 to-pink-900 text-white pt-24">
+    <section className="min-h-screen flex flex-col justify-center items-center text-center px-6 bg-gradient-to-b from-black to-gray-900 text-white">
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
-        className="text-center px-6"
+        className="max-w-3xl"
       >
-        <h1 className="text-5xl md:text-6xl font-bold mb-4">
-          Hi, I’m <span className="text-pink-400">Suliman</span>
+        <h1 className="text-5xl md:text-7xl font-bold mb-4">
+          <span className="text-blue-500">Sulaiman</span>
         </h1>
 
-        <p className="text-gray-300 max-w-xl mx-auto mb-8 text-lg">
-          Computer Engineer & Data Scientist passionate about AI, Web Development,
-          and building impactful digital products.
+        <p className="text-xl md:text-2xl text-gray-300 mb-8 leading-relaxed">
+          Civil Engineer & Project Management Specialist  
+          <br />
+          Bridging engineering, sustainability, and digital systems to build efficient, data-driven solutions.
         </p>
 
-        {/* Buttons */}
-        <div className="flex justify-center gap-4 mb-8">
+        <div className="flex justify-center gap-4">
           <a
             href="#projects"
-            className="bg-pink-500 hover:bg-pink-600 px-6 py-3 rounded-lg font-semibold transition"
+            className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl transition"
           >
-            View Projects
+            View Work
           </a>
-
           <a
-            href="/Suliman_Resume.pdf"
-            download
-            className="border border-pink-400 hover:bg-pink-400 hover:text-black px-6 py-3 rounded-lg transition"
+            href="#contact"
+            className="border border-gray-400 hover:bg-blue-700 px-6 py-3 rounded-xl transition"
           >
-            Download CV
-          </a>
-        </div>
-
-        {/* Social Links */}
-        <div className="flex justify-center gap-6 text-2xl">
-          <a href="#" className="hover:text-pink-400 transition">
-            <FaGithub />
-          </a>
-          <a href="#" className="hover:text-pink-400 transition">
-            <FaLinkedin />
-          </a>
-          <a href="#" className="hover:text-pink-400 transition">
-            <FaTwitter />
+            Contact Me
           </a>
         </div>
       </motion.div>

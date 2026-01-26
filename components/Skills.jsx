@@ -57,7 +57,7 @@ export default function Skills() {
             viewport={{ once: true }}
             className="bg-gray-900 rounded-xl p-6 shadow-lg"
           >
-            <h3 className="text-xl font-semibold mb-4 text-pink-400">
+            <h3 className="text-xl font-semibold mb-4 text-blue-500">
               {group.category}
             </h3>
 
@@ -65,9 +65,9 @@ export default function Skills() {
               {group.items.map((skill, idx) => (
                 <div
                   key={idx}
-                  className="flex items-center gap-2 bg-black border border-gray-700 px-4 py-2 rounded-lg hover:border-pink-400 hover:scale-105 transition"
+                  className="flex items-center gap-2 bg-black border border-gray-700 px-4 py-2 rounded-lg hover:border-blue-400 hover:scale-105 transition"
                 >
-                  <span className="text-pink-400 text-xl">
+                  <span className="text-blue-500 text-xl">
                     {skill.icon}
                   </span>
                   <span>{skill.name}</span>

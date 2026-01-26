@@ -7,8 +7,11 @@ export default function Navbar() {
 
   const links = [
     { name: "About", href: "#about" },
-    { name: "Skills", href: "#skills" },
     { name: "Projects", href: "#projects" },
+    { name: "Experience", href: "#experience" },
+    { name: "Skills", href: "#skills" },
+    { name: "Research", href: "#research" },
+    { name: "Writing", href: "#writing" },
     { name: "Contact", href: "#contact" },
   ]
 

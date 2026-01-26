@@ -2,90 +2,98 @@
 import { motion } from "framer-motion"
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa"
 
-const projects = [
-  {
-    title: "AI Damage Classifier",
-    description: "AI model to classify building damages from images using deep learning.",
-    tech: ["Python", "TensorFlow", "Computer Vision"],
-    github: "https://github.com/USERNAME/ai-damage-classifier",
-    live: "#"
-  },
-  {
-    title: "Portfolio Website",
-    description: "Personal portfolio built with Next.js and Tailwind CSS.",
-    tech: ["Next.js", "Tailwind", "Framer Motion"],
-    github: "https://github.com/USERNAME/portfolio",
-    live: "#"
-  },
-  {
-    title: "Data Dashboard",
-    description: "Interactive dashboard for data analysis and visualization.",
-    tech: ["React", "Chart.js", "API"],
-    github: "https://github.com/USERNAME/data-dashboard",
-    live: "#"
-  }
-]
+export default function FeaturedProjects() {
+  const projects = [
+    {
+      title: "Smart Construction Dashboard",
+      problem: "عدم وجود لوحة مركزية لمتابعة تقدم المشاريع الإنشائية.",
+      constraints: "وقت محدود + داتا غير منظمة.",
+      solution: "تصميم داشبورد تفاعلي لعرض التقدم والمؤشرات الرئيسية.",
+      tech: ["React", "Next.js", "Chart.js"],
+      results: "تحسين وضوح المتابعة بنسبة 40%.",
+      github: "https://github.com/yourname/project1",
+      demo: "https://project1.vercel.app"
+    },
+    {
+      title: "Damage Assessment System",
+      problem: "صعوبة تصنيف أضرار المباني بعد الكوارث.",
+      constraints: "صور قليلة + عدم وجود داتا مصنفة.",
+      solution: "بناء نموذج أولي لتصنيف الضرر باستخدام الذكاء الاصطناعي.",
+      tech: ["Python", "CNN", "TensorFlow"],
+      results: "دقة تصنيف مبدئية 78%.",
+      github: "https://github.com/yourname/project2",
+      demo: "#"
+    }
+  ]
 
-export default function Projects() {
   return (
-    <section id="projects" className="bg-black text-white py-20 px-6">
-      <h2 className="text-4xl font-bold text-center mb-12">
-        Projects
-      </h2>
+    <section
+      id="projects"
+      className="px-8 py-20 bg-gradient-to-b from-black to-gray-900 text-white"
+    >
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.6 }}
+        className="max-w-6xl mx-auto"
+      >
+        <h2 className="text-4xl font-bold mb-12 text-blue-500 text-center">
+          Featured Case Studies
+        </h2>
 
-      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-        {projects.map((project, i) => (
-          <motion.div
-            key={i}
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: i * 0.1 }}
-            viewport={{ once: true }}
-            className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-xl p-6 shadow-lg hover:scale-105 transition"
-          >
-            <h3 className="text-xl font-bold mb-2 text-pink-400">
-              {project.title}
-            </h3>
+        <div className="grid md:grid-cols-2 gap-8">
+          {projects.map((project, i) => (
+            <motion.div
+              key={i}
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: i * 0.1 }}
+              viewport={{ once: true }}
+              className="bg-gray-900 border border-gray-700 rounded-2xl p-6 shadow-lg hover:border-blue-400 transition"
+            >
+              <h3 className="text-2xl font-semibold mb-4">
+                {project.title}
+              </h3>
 
-            <p className="text-gray-300 mb-4">
-              {project.description}
-            </p>
+              <div className="space-y-2 text-gray-300">
+                <p><span className="text-blue-500">Problem:</span> {project.problem}</p>
+                <p><span className="text-blue-500">Constraints:</span> {project.constraints}</p>
+                <p><span className="text-blue-500">Solution:</span> {project.solution}</p>
+                <p><span className="text-blue-500">Results:</span> {project.results}</p>
+              </div>
 
-            {/* Tech stack */}
-            <div className="flex flex-wrap gap-2 mb-4">
-              {project.tech.map((t, idx) => (
-                <span
-                  key={idx}
-                  className="text-sm bg-pink-500/20 text-pink-400 px-3 py-1 rounded-full"
-                >
-                  {t}
-                </span>
-              ))}
-            </div>
+              <div className="mt-4 flex flex-wrap gap-2">
+                {project.tech.map((t, idx) => (
+                  <span
+                    key={idx}
+                    className="bg-black border border-gray-700 px-3 py-1 rounded-full text-sm"
+                  >
+                    {t}
+                  </span>
+                ))}
+              </div>
 
-            {/* Buttons */}
-            <div className="flex gap-4">
-              <a
-                href={project.github}
-                target="_blank"
-                className="flex items-center gap-2 text-sm border border-pink-400 px-4 py-2 rounded hover:bg-pink-400 hover:text-black transition"
-              >
-                <FaGithub /> GitHub
-              </a>
-
-              {project.live !== "#" && (
+              <div className="mt-6 flex gap-4">
                 <a
-                  href={project.live}
+                  href={project.github}
                   target="_blank"
-                  className="flex items-center gap-2 text-sm border border-gray-400 px-4 py-2 rounded hover:bg-white hover:text-black transition"
+                  className="flex items-center gap-2 px-4 py-2 bg-gray-800 rounded-lg hover:bg-blue-700 transition"
                 >
-                  <FaExternalLinkAlt /> Live
+                  <FaGithub /> GitHub
                 </a>
-              )}
-            </div>
-          </motion.div>
-        ))}
-      </div>
+                <a
+                  href={project.demo}
+                  target="_blank"
+                  className="flex items-center gap-2 px-4 py-2 bg-gray-800 rounded-lg hover:bg-blue-700 transition"
+                >
+                  <FaExternalLinkAlt /> Demo
+                </a>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </motion.div>
     </section>
   )
 }

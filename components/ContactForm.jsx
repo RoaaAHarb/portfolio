@@ -40,30 +40,31 @@ export default function Contact() {
             <input
               type="text"
               placeholder="Your Name"
-              className="bg-black border border-gray-700 rounded px-4 py-3 focus:outline-none focus:border-pink-400"
+              className="bg-black border border-gray-700 rounded px-4 py-3 focus:outline-none focus:border-blue-400"
             />
             <input
               type="email"
               placeholder="Your Email"
-              className="bg-black border border-gray-700 rounded px-4 py-3 focus:outline-none focus:border-pink-400"
+              className="bg-black border border-gray-700 rounded px-4 py-3 focus:outline-none focus:border-blue-400"
             />
           </div>
 
           <input
             type="text"
             placeholder="Subject"
-            className="w-full bg-black border border-gray-700 rounded px-4 py-3 focus:outline-none focus:border-pink-400"
+            className="w-full bg-black border border-gray-700 rounded px-4 py-3 focus:outline-none focus:border-blue-400"
           />
 
           <textarea
             rows="5"
             placeholder="Your Message"
-            className="w-full bg-black border border-gray-700 rounded px-4 py-3 focus:outline-none focus:border-pink-400"
+            className="w-full bg-black border border-gray-700 rounded px-4 py-3 focus:outline-none focus:border-blue-400"
           />
 
           <button
             type="submit"
-            className="w-full bg-pink-500 hover:bg-pink-600 text-black font-semibold py-3 rounded transition"
+            className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded transition"
+
           >
             Send Message
           </button>
@@ -71,13 +72,13 @@ export default function Contact() {
 
         {/* Social Links */}
         <div className="flex justify-center gap-6 mt-10 text-2xl">
-          <a href="mailto:your@email.com" className="hover:text-pink-400">
+          <a href="mailto:your@email.com" className="hover:text-blue-400">
             <FaEnvelope />
           </a>
-          <a href="https://linkedin.com/in/yourusername" target="_blank" className="hover:text-pink-400">
+          <a href="https://linkedin.com/in/yourusername" target="_blank" className="hover:text-blue-400">
             <FaLinkedin />
           </a>
-          <a href="https://github.com/yourusername" target="_blank" className="hover:text-pink-400">
+          <a href="https://github.com/yourusername" target="_blank" className="hover:text-blue-400">
             <FaGithub />
           </a>
         </div>
